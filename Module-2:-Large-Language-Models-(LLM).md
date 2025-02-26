@@ -1,4 +1,4 @@
-**Lecture Notes: Large Language Models (LLM)**
+**Large Language Models (LLM)**
 
 **1. Introduction to Large Language Models (LLM)**
    - Definition: A Large Language Model (LLM) is an advanced artificial intelligence (AI) model trained on vast amounts of textual data to understand and generate human-like language.
